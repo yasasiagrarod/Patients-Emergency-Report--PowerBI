@@ -1,0 +1,1 @@
+Power BI dashboard built using a sample dataset to analyze Emergency Room patient visits. The report provides insights into total visits, patient demographics, referral types, wait times, satisfaction scores, and visit trends across time, supporting data-driven healthcare analysis and reporting.
